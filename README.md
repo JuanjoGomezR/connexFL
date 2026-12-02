@@ -4,6 +4,8 @@ ConnexFL helps Colombian public procurement lawyers decide, faster and with a cl
 
 The lawyer uploads the tender documents (prepliego, final pliego and annexes) and the profile of each client company. The platform extracts the requirements, compares them against each company, and returns a verdict per requirement (meets / does not meet / pending) with the reasoning behind it. The lawyer reviews, confirms or corrects each verdict, and the platform keeps both the AI result and the human decision.
 
+Screenshots and the technical decisions behind it: [juanjosegomez.vercel.app/en/work/connexfl](https://juanjosegomez.vercel.app/en/work/connexfl)
+
 ## Who it's for
 
 Lawyers and small firms that prepare bids for Colombian public tenders. Today they read long documents by hand to check every requirement. The goal is to let one lawyer evaluate many more tenders per week without losing control of the decision.
